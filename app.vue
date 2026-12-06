@@ -4,26 +4,9 @@ import { SpeedInsights } from "@vercel/speed-insights/nuxt";
 </script>
 
 <template>
-  <div>
-    <div
-      class="bg-[#151515] text-white transition-all duration-500"
-    >
-      <NuxtLayout class="still this container tho">
-        <div
-          class="h-[100dvh] overflow-x-hidden  overflow-y-scroll"
-        >
-          <div
-            class="scroll-none bg-[#151515] w-full text-white enter-transition-layout"
-          >
-            <NuxtLoadingIndicator color="#00a6fb" />
-          </div>
-          <NuxtPage
-            class="enter-transition-layout scroll-none container mx-auto sm:px-4 px-2 overflow-x-hidden max-h-full overflow-y-scroll pb-12"
-          ></NuxtPage>
-          <SpeedInsights />
-          <Analytics />
-        </div>
-      </NuxtLayout>
-    </div>
-  </div>
+  <NuxtLayout>
+    <NuxtPage />
+  </NuxtLayout>
+  <SpeedInsights />
+  <Analytics />
 </template>

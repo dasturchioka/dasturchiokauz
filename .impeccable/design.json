@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T16:52:01+00:00",
+  "title": "Design System: dasturchioka",
+  "extensions": {
+    "colorMeta": {
+      "telegram": {
+        "role": "primary",
+        "displayName": "Telegram Contact Blue",
+        "canonical": "#1670a6",
+        "tonalRamp": [
+          "#152a37",
+          "#1e4b66",
+          "#216e9b",
+          "#1f91d6",
+          "#54aade",
+          "#8fc2e0",
+          "#c4dbe9",
+          "#eef3f7"
+        ]
+      },
+      "telegram-deep": {
+        "role": "primary",
+        "displayName": "Deep Contact Blue",
+        "canonical": "#125d8a",
+        "tonalRamp": [
+          "#152b37",
+          "#1e4b67",
+          "#216e9c",
+          "#1f91d6",
+          "#54aade",
+          "#8fc2e0",
+          "#c4dbe9",
+          "#eef3f7"
+        ]
+      },
+      "live": {
+        "role": "secondary",
+        "displayName": "Availability Green",
+        "canonical": "#1f9d55",
+        "tonalRamp": [
+          "#173524",
+          "#23623e",
+          "#299457",
+          "#2aca6f",
+          "#5dd590",
+          "#94dbb3",
+          "#c6e6d4",
+          "#eef6f2"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#16161a",
+        "tonalRamp": [
+          "#242428",
+          "#3e3e46",
+          "#585865",
+          "#707084",
+          "#9292a0",
+          "#b3b3bc",
+          "#d4d4d8",
+          "#f2f2f3"
+        ]
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "Soft Graphite",
+        "canonical": "#5d5d66",
+        "tonalRamp": [
+          "#252527",
+          "#404044",
+          "#5b5b62",
+          "#757580",
+          "#95959d",
+          "#b5b5ba",
+          "#d5d5d7",
+          "#f2f2f3"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Neutral Paper",
+        "canonical": "#f6f6f4",
+        "tonalRamp": [
+          "#282824",
+          "#47473e",
+          "#666656",
+          "#86866e",
+          "#a2a290",
+          "#bdbdb2",
+          "#d9d9d4",
+          "#f3f3f2"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#e4e4e0",
+        "tonalRamp": [
+          "#282825",
+          "#46463f",
+          "#646459",
+          "#838372",
+          "#9f9f93",
+          "#bbbbb4",
+          "#d8d8d5",
+          "#f3f3f2"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Strong Hairline",
+        "canonical": "#b9b9b3",
+        "tonalRamp": [
+          "#272725",
+          "#444440",
+          "#62625b",
+          "#7f7f75",
+          "#9d9d95",
+          "#babab5",
+          "#d7d7d5",
+          "#f2f2f2"
+        ]
+      },
+      "chip": {
+        "role": "neutral",
+        "displayName": "Chip White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#424242",
+          "#5e5e5e",
+          "#7a7a7a",
+          "#999999",
+          "#b8b8b8",
+          "#d6d6d6",
+          "#f2f2f2"
+        ]
+      }
+    },
+    "projectSwatches": {
+      "source": "lib/profile.ts (content data, not tokens)",
+      "values": {
+        "PANDA": "#FFC414",
+        "Yangi Hayot": "#0F7A3A",
+        "LUMMI": "#CFC6B8",
+        "Tamal Invest": "#2CB98F",
+        "IELTS mock exam": "#164A8B",
+        "Gray Area": "#111111"
+      },
+      "ring": "inset 0 0 0 1px rgb(0 0 0 / 0.12)"
+    },
+    "typographyMeta": {
+      "closing": {
+        "displayName": "Closing",
+        "purpose": "The single closing question in the footer; 26px on mobile, 30px from 640px; text-wrap balance."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Story column at 90% ink; 600 ink for the person's names, 500 ink for employers."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project names in Work rows, after the swatch. Masthead name is 17px/600/-0.01em."
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "Sentence-case section headings: Work, Experience, Stack, Quick answers."
+      },
+      "secondary": {
+        "displayName": "Secondary",
+        "purpose": "Project lines, FAQ answers, experience rows, in soft graphite."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Locale/time, project kind and link, footer metadata."
+      },
+      "date": {
+        "displayName": "Date",
+        "purpose": "Date ranges and years only; tabular figures."
+      }
+    },
+    "shadows": [
+      {
+        "name": "preview-lift",
+        "value": "0 18px 40px -12px rgb(22 22 26 / 0.28)",
+        "purpose": "Only the floating screenshot preview."
+      }
+    ],
+    "focus": {
+      "value": "outline: 2px solid #16161a; outline-offset: 3px; border-radius: 4px",
+      "purpose": "Every focusable element."
+    },
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Entrance, swatch scale, preview reveal, dot pulse."
+      },
+      {
+        "name": "settle",
+        "value": "700ms ease-out-expo; from opacity 0, translateY(8px), blur(3px); 70ms stagger per block",
+        "purpose": "The one load entrance, top to bottom. Off under reduced motion."
+      },
+      {
+        "name": "pulse-ring",
+        "value": "1.6s ease-out-expo, 0.9s delay, 2 iterations; scale 1 to 2.6, opacity 0.5 to 0",
+        "purpose": "Availability dot; runs twice then stops. Off under reduced motion."
+      },
+      {
+        "name": "hairline-hover",
+        "value": "160ms ease-out",
+        "purpose": "Chip border and link underline on hover."
+      },
+      {
+        "name": "swatch-scale",
+        "value": "220ms ease-out-expo, scale 1.35",
+        "purpose": "Chip swatch on hover or focus."
+      },
+      {
+        "name": "preview-reveal",
+        "value": "300ms ease-out-expo; from scale 0.95, opacity 0, blur 2px; position lerp 0.18/frame",
+        "purpose": "Floating preview; lerp disabled under reduced motion."
+      },
+      {
+        "name": "button-press",
+        "value": "200ms ease-out; translateY(1px) on active",
+        "purpose": "Contact button."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px",
+        "purpose": "Desktop masthead, two-column Experience/Stack, larger closing line."
+      },
+      {
+        "name": "md",
+        "value": "768px",
+        "purpose": "Floating preview enabled (also requires a fine hover pointer)."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Project Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Inline project name with its brand swatch; links to the Work row and drives the floating preview.",
+      "html": "<p class=\"ds-prose\">Alongside that I'm building <a href=\"#\" class=\"ds-chip\"><span class=\"ds-swatch\" style=\"background:#FFC414\"></span>PANDA</a>, an ERP for an EV car service, and freelanced on <a href=\"#\" class=\"ds-chip\"><span class=\"ds-swatch\" style=\"background:#CFC6B8\"></span>LUMMI</a>.</p>",
+      "css": ".ds-prose{font-family:Geist,ui-sans-serif,system-ui,sans-serif;font-size:17px;line-height:1.68;color:rgb(22 22 26/.9);max-width:620px;margin:0}.ds-chip{display:inline-flex;align-items:center;gap:.4em;padding:.05em .45em .1em .35em;border:1px solid #e4e4e0;border-radius:6px;background:#fff;color:#16161a;font-weight:500;line-height:1.35;white-space:nowrap;text-decoration:none;transition:border-color 160ms ease-out}.ds-chip:hover,.ds-chip:focus-visible{border-color:#b9b9b3}.ds-chip:focus-visible{outline:2px solid #16161a;outline-offset:3px}.ds-swatch{width:.6em;height:.6em;border-radius:2px;flex:none;box-shadow:inset 0 0 0 1px rgb(0 0 0/.12);transition:transform 220ms cubic-bezier(.16,1,.3,1)}.ds-chip:hover .ds-swatch,.ds-chip:focus-visible .ds-swatch{transform:scale(1.35)}"
+    },
+    {
+      "name": "Contact Button",
+      "kind": "button",
+      "refersTo": "button-contact",
+      "description": "The one filled control: Message on Telegram.",
+      "html": "<a href=\"#\" class=\"ds-btn-contact\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M9.78 18.65l.28-4.23 7.68-6.93c.34-.31-.07-.46-.52-.19L7.74 13.3l-4.1-1.28c-.88-.28-.9-.88.2-1.32L19.8 4.55c.73-.33 1.43.18 1.15 1.3L18.23 18.65c-.19.91-.74 1.13-1.5.71l-4.14-3.06-1.99 1.94c-.23.23-.42.41-.82.41z\"/></svg>Message on Telegram</a>",
+      "css": ".ds-btn-contact{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:8px;background:#1670a6;color:#fff;font-family:Geist,ui-sans-serif,system-ui,sans-serif;font-size:15px;font-weight:500;text-decoration:none;transition:background-color 200ms ease-out,transform 200ms ease-out}.ds-btn-contact:hover{background:#125d8a}.ds-btn-contact:active{transform:translateY(1px)}.ds-btn-contact:focus-visible{outline:2px solid #16161a;outline-offset:3px}"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Underlined prose and quiet links; underline darkens on hover.",
+      "html": "<p class=\"ds-links\"><a href=\"#\" class=\"ds-link\">lummi.uz</a> <a href=\"#\" class=\"ds-link ds-link-quiet\">LinkedIn</a> <a href=\"#\" class=\"ds-link ds-link-quiet\">GitHub</a></p>",
+      "css": ".ds-links{display:flex;gap:20px;font-family:Geist,ui-sans-serif,system-ui,sans-serif;font-size:15px;margin:0}.ds-link{color:#16161a;text-decoration:underline;text-decoration-color:#c4c4be;text-decoration-thickness:1px;text-underline-offset:3px;transition:text-decoration-color 160ms ease-out,color 160ms ease-out}.ds-link:hover{text-decoration-color:currentColor}.ds-link-quiet{color:#5d5d66}.ds-link-quiet:hover{color:#16161a}.ds-link:focus-visible{outline:2px solid #16161a;outline-offset:3px;border-radius:4px}"
+    },
+    {
+      "name": "Work Row",
+      "kind": "card",
+      "refersTo": "work-thumb",
+      "description": "Thumbnail beside swatch, name, mono year, description, kind and live link; hairline dividers.",
+      "html": "<ol class=\"ds-work\"><li class=\"ds-row\"><div class=\"ds-thumb\"></div><div><div class=\"ds-row-head\"><h3 class=\"ds-row-title\"><span class=\"ds-sw\" style=\"background:#2CB98F\"></span>Tamal Invest</h3><span class=\"ds-year\">2025</span></div><p class=\"ds-row-line\">Rental platform, built end to end.</p><p class=\"ds-row-meta\"><span>Web app</span><a href=\"#\">Live site</a></p></div></li></ol>",
+      "css": ".ds-work{list-style:none;margin:0;padding:0;border-top:1px solid #e4e4e0;border-bottom:1px solid #e4e4e0;font-family:Geist,ui-sans-serif,system-ui,sans-serif;max-width:620px}.ds-row{display:grid;grid-template-columns:112px 1fr;gap:16px;padding:16px 0}.ds-thumb{aspect-ratio:1.6;border:1px solid #e4e4e0;border-radius:6px;background:linear-gradient(135deg,#eef6f3,#f6f6f4);transition:border-color 200ms ease-out,filter 200ms ease-out}.ds-row:hover .ds-thumb{border-color:#b9b9b3;filter:brightness(1.03)}.ds-row-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.ds-row-title{display:flex;align-items:center;gap:8px;margin:0;font-size:16px;font-weight:600;color:#16161a}.ds-sw{width:.6em;height:.6em;border-radius:2px;box-shadow:inset 0 0 0 1px rgb(0 0 0/.12)}.ds-year{font-family:'Geist Mono',ui-monospace,monospace;font-size:12px;color:#5d5d66}.ds-row-line{margin:4px 0 0;font-size:15px;line-height:1.55;color:#5d5d66}.ds-row-meta{margin:6px 0 0;display:flex;gap:12px;font-size:13px;color:#5d5d66}.ds-row-meta a{color:#16161a;text-decoration:underline;text-decoration-color:#c4c4be;text-underline-offset:3px}"
+    },
+    {
+      "name": "Floating Preview",
+      "kind": "custom",
+      "refersTo": "work-preview",
+      "description": "Screenshot frame that floats in the right gutter on chip/row hover or focus; the only shadowed object.",
+      "html": "<div class=\"ds-preview\"><div class=\"ds-preview-img\"></div></div>",
+      "css": ".ds-preview{width:320px;overflow:hidden;border:1px solid #e4e4e0;border-radius:10px;background:#fff;box-shadow:0 18px 40px -12px rgb(22 22 26/.28);transition:opacity 300ms cubic-bezier(.16,1,.3,1),transform 300ms cubic-bezier(.16,1,.3,1)}.ds-preview-img{height:200px;background:linear-gradient(135deg,#fff3cc,#f6f6f4)}"
+    },
+    {
+      "name": "Availability Link",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Green dot that pulses twice, then rests; the label is the Telegram link.",
+      "html": "<a href=\"#\" class=\"ds-avail\"><span class=\"ds-dot\"></span>Available for projects</a>",
+      "css": ".ds-avail{display:inline-flex;align-items:center;gap:8px;font-family:Geist,ui-sans-serif,system-ui,sans-serif;font-size:13px;color:#16161a;text-decoration:underline;text-decoration-color:#c4c4be;text-underline-offset:3px}.ds-avail:hover{text-decoration-color:currentColor}.ds-dot{position:relative;width:7px;height:7px;border-radius:999px;background:#1f9d55}.ds-dot::after{content:'';position:absolute;inset:0;border-radius:inherit;background:#1f9d55;animation:ds-pulse 1.6s cubic-bezier(.16,1,.3,1) .9s 2 both}@keyframes ds-pulse{from{transform:scale(1);opacity:.5}to{transform:scale(2.6);opacity:0}}@media (prefers-reduced-motion:reduce){.ds-dot::after{animation:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Letter With Evidence",
+    "overview": "A single narrow column of first-person prose on quiet, near-neutral paper. Every project named in the story is a hairline chip carrying a swatch of its real brand colour, and pointing at it floats the real screenshot into the empty right gutter. Everything else stays out of the way: one sans family, one ink, one secondary grey, hairlines instead of boxes. Density is low and the rhythm literary; the system refuses the dark developer hero with a typing animation and the agency services grid.",
+    "keyCharacteristics": [
+      "Light, near-neutral paper ground; never cream, never dark.",
+      "Colour comes only from project brand swatches, plus one reserved contact blue and one availability green.",
+      "Geist for everything; Geist Mono only for date ranges.",
+      "Flat surfaces with 1px hairlines; the floating preview is the only lifted object.",
+      "One staggered settle on load; all motion respects reduced motion."
+    ],
+    "rules": [
+      {
+        "name": "The Borrowed Colour Rule",
+        "body": "The page owns no accent. Saturated colour appears only as a project's real brand swatch, the reserved contact blue, or the availability dot.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Door Rule",
+        "body": "Telegram blue marks the contact action and nothing else.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "Geist sets everything. Geist Mono appears only on date ranges.",
+        "section": "typography"
+      },
+      {
+        "name": "The Weight, Not Size Rule",
+        "body": "Within the column, rank is expressed by 600/500/400 and ink/graphite. Only the closing line is set large.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Lifted Thing Rule",
+        "body": "Only the floating preview casts a shadow. Chips, rows, thumbnails and buttons stay flat.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do introduce every project in prose as a Project Chip with its real brand swatch, linked to its Work row.",
+      "Do keep colour borrowed: a new accent enters only as a project's brand swatch.",
+      "Do reserve contact blue for the Telegram action.",
+      "Do separate content with 1px hairlines and whitespace; strengthen the hairline for hover.",
+      "Do set dates in Geist Mono with tabular figures, and nothing else in mono.",
+      "Do give every motion a reduced-motion fallback that removes it."
+    ],
+    "donts": [
+      "Don't use a dark developer hero with a typing animation, or an agency-style services grid.",
+      "Don't shift the paper toward cream or darken it.",
+      "Don't use contact blue or availability green decoratively.",
+      "Don't add resting shadows to chips, rows, thumbnails or buttons; only the floating preview lifts.",
+      "Don't add a second loop to the page: the availability pulse runs twice and stops."
+    ]
+  }
+}
