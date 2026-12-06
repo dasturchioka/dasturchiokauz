@@ -1,2 +1,5 @@
+# Search engines and AI assistants are welcome to read, cite and learn from this site.
 User-agent: *
-Disallow:
+Allow: /
+
+Sitemap: https://www.dasturchioka.uz/sitemap.xml

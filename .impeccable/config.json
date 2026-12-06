@@ -1,0 +1,20 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "geist",
+        "createdAt": "2026-12-06T16:48:41.401Z",
+        "reason": "finish reviewer: neutral reading face is right for this Read-mode, text-first page; identity comes from prose, brand chips and screenshots"
+      },
+      {
+        "rule": "overused-font",
+        "value": "geist mono",
+        "createdAt": "2026-12-06T16:48:41.409Z",
+        "reason": "finish reviewer: used only for date ranges"
+      }
+    ]
+  }
+}
