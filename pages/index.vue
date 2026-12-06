@@ -280,6 +280,7 @@ useHead({
               <p class="mt-1.5 flex flex-wrap items-center gap-x-3 text-[13px] text-soft">
                 <span>{{ x.kind }}</span>
                 <a v-if="x.url" :href="x.url" target="_blank" rel="noopener" class="prose-link text-ink">{{ x.urlLabel }}</a>
+                <NuxtLink v-if="x.caseStudy" :to="x.caseStudy" class="prose-link font-medium text-ink">Read the case study →</NuxtLink>
               </p>
             </div>
           </article>
