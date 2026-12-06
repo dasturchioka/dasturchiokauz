@@ -49,6 +49,7 @@ Confirmed facts (from the user and his approved LinkedIn profile, 2026-12-06):
 - IELTS platform scale: Intellectuals admin dashboard showed 380 users and 579 test results (2026-12-06), so "hundreds of students" holds.
 - Gray Area combines Spotify, Dice and Resident Advisor event data (approved LinkedIn copy, 2026-12-06).
 - Confirmed by user 2026-12-06: every freelance client (incl. US and Europe) came through people who knew his work; he has integrated Payme, Click and Uzum payments; the 380 Intellectuals users are students; clients work with him directly, from the first call to launch (no team).
+- Confirmed by user 2026-12-06 (LinkedIn audit): Gray Area serves personalised recommendations to thousands of users; he has built a delivery platform for a freelance client.
 - Hometown: Khorezm. Numex (personal finance app with voice input, Flutter + Go, Feb–May 2026) was his own product and did not take off; mention it honestly.
 - Images: ~/Work/portfolio-media/*.jpg (1600x1000 project media); portraits in public/ (Sardor-Aminov.png, images/profile1-3).
 
