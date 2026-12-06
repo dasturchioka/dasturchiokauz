@@ -45,6 +45,7 @@ export type Project = {
   year?: string;
   url?: string;
   urlLabel?: string;
+  caseStudy?: string;
   color: string;
   icon: string;
   tone: Tone;
@@ -62,6 +63,7 @@ export const projects: Project[] = [
     year: "2026, in progress",
     color: "#FFC414",
     icon: "/icons/org/panda.webp",
+    caseStudy: "/work/panda",
     tone: "amber",
     image: "/images/work/panda.webp",
     thumb: "/images/work/panda-thumb.webp",
