@@ -138,13 +138,6 @@ useHead({
       <div class="min-w-0 flex-1">
         <h1 class="text-[17px] font-semibold leading-tight tracking-[-0.01em]">{{ person.name }}</h1>
         <p class="text-[15px] leading-snug text-soft">{{ person.role }}</p>
-        <a
-          v-if="person.available"
-          :href="person.links.telegram"
-          target="_blank"
-          rel="noopener"
-          class="prose-link mt-0.5 hidden items-center gap-2 text-[13px] text-ink sm:inline-flex"
-        ><span class="live-dot" aria-hidden="true" />Available for projects</a>
       </div>
       <div class="flex shrink-0 items-center gap-3">
         <div class="hidden text-right leading-snug sm:block">
@@ -162,15 +155,6 @@ useHead({
         />
       </div>
     </header>
-
-    <a
-      v-if="person.available"
-      :href="person.links.telegram"
-      target="_blank"
-      rel="noopener"
-      class="settle prose-link mt-4 inline-flex items-center gap-2 text-[13px] text-ink sm:hidden"
-      style="--i: 1"
-    ><span class="live-dot" aria-hidden="true" />Available for projects</a>
 
     <!-- Story -->
     <section aria-label="About" class="mt-10 space-y-5 text-[17px] leading-[1.68] text-ink/90 sm:mt-12">

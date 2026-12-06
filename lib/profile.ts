@@ -9,7 +9,7 @@ export const site = {
 export const person = {
   name: "Sardor Aminov",
   handle: "dasturchioka",
-  role: "Full-stack engineer",
+  role: "Software Engineer",
   city: "Tashkent",
   hometown: "Khorezm",
   country: "Uzbekistan",
